@@ -165,8 +165,10 @@
       {
         "id": "eNrWEglLyT",
         "title": "国内的账单对账不准",
-        "status": "planned",
+        "status": "completed",
         "plannedAt": "2026-11-05 18:30:05",
+        "startedAt": "2026-12-14 20:01:41",
+        "completedAt": "2026-12-14 20:01:41",
         "priority": 3,
         "dueAt": "2026-11-20"
       },
@@ -213,6 +215,15 @@
         "priority": 2,
         "detail": "韩竹琴",
         "dueAt": "2026-12-07"
+      },
+      {
+        "id": "1XSOcI6Y8e",
+        "title": "第三方API对接",
+        "status": "planned",
+        "plannedAt": "2026-12-14 20:02:09",
+        "priority": 2,
+        "detail": "1050897-小麦API对接第三方小程序\n暂定杨阳",
+        "dueAt": "2026-12-22"
       }
     ]
   }
